@@ -1,0 +1,23 @@
+{
+  "name": "streaming-getit",
+  "version": "1.0.0",
+  "description": "Stream your Android phone to OBS Studio over USB-C at up to 2K 60fps. Minimal, fast, no bloat.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "setup": "node scripts/setup-binaries.js"
+  },
+  "keywords": [
+    "streaming",
+    "android",
+    "obs",
+    "scrcpy",
+    "screen-mirror",
+    "usb"
+  ],
+  "author": "GetIt",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^42.3.3"
+  }
+}
